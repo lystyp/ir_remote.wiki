@@ -8,9 +8,9 @@ https://sites.google.com/site/raspberrypidiy/pc-to-rpi/ssh
 但問題來了，putty是用ip連，ifconfig只是同一個區網的ip，不是真正的ip啊，
 解法:
 讓電腦跟樹梅派都在同一個手機連就好了.....
------
+.........
 要念的東西 > 怎麼讓樹梅派有固定ip，不用同區網也可以連
------
+.........
 
 2.
 幫樹梅派架ftp
@@ -39,9 +39,9 @@ https://blog.51cto.com/wb127/498822
 紅外線原理
 
 http://coopermaa2nd.blogspot.com/2010/01/nec-ir-protocol.html
------
+.........
 要念的東西 > modprobe 這個指令幹嘛用的
------
+.........
 
 4.
 要抓冷氣遙控器訊號，目前是看這篇
