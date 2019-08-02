@@ -17,16 +17,22 @@ http://yhhuang1966.blogspot.com/2017/02/ftp.html
 3.
 開始處裡紅外線訊號
 造這個可以設定好環境
+
 http://yoshiesk.blogspot.com/2017/09/lirc.html
+
 但遇到問題是抓不到冷氣的紅外線訊號，(抓不到gap)
 像電視遙控器那種，只要按著不放，遙控器就會一直發訊號，
 每個訊號中間都會有一個gap間隔，來切開訊號，
 但像冷氣遙控器這個，你按一下不管按再久他就是只會發一次訊號的，就沒有gap，
 就不能用那個網頁的方法來抓
+
 p.s.
 紅外線格式
+
 http://www.voidcn.com/article/p-umsecbtc-by.html
+
 https://blog.51cto.com/wb127/498822
+
 
 4.
 要抓冷氣遙控器訊號，目前是看這篇
