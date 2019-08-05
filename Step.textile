@@ -10,10 +10,8 @@ https://sites.google.com/site/raspberrypidiy/pc-to-rpi/ssh
 讓電腦跟樹梅派都在同一個手機連就好了.....
 
 .........
-
 要念的東西 > 怎麼讓樹梅派有固定ip，不用同區網也可以連
-
-.........
+........
 
 2.
 幫樹梅派架ftp
@@ -44,11 +42,35 @@ https://blog.51cto.com/wb127/498822
 http://coopermaa2nd.blogspot.com/2010/01/nec-ir-protocol.html
 
 .........
-
 要念的東西 > modprobe 這個指令幹嘛用的
-
 .........
 
 4.
 要抓冷氣遙控器訊號，目前是看這篇
 https://www.cnx-software.com/2017/03/12/how-to-control-your-air-conditioner-with-raspberry-pi-board-and-anavi-infrared-phat/
+
+要把自己收到的冷氣訊號改寫進config，接著用
+irsend LIST  XXX  ""
+來秀出我自己做的指令時，一直發生
+unknown remote: "XXX"
+Error running command: Input/output error，
+原因:
+RAW_CODES格式
+begin codes要改成begin raw_codes，
+end一樣，
+接著重點是，
+RAW_CODES好像都是6的倍數+1，像這樣
+             8456    4171     545    1585     544    1578
+              550    1577     552     546     518    1581
+              548     524     550    1581     548    1574
+              554    4179     548     524     550     548
+              527     544     520     551     524     547
+              528     543     521     551     524     547
+              601
+但我抓到的訊號剛好六的倍數，難怪不行QAQ
+p.s.
+要怎麼測試改過的config，
+本來我都改完重開機再下
+irsend LIST  XXX  ""，
+後來發現不用重開機，
+下sudo kill $(pidof lircd)再下irsend LIST  XXX  ""就可以了
