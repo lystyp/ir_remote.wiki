@@ -13,3 +13,13 @@ client有server的公鑰可以傳資料給server，
 怕別人做假的公鑰，讓client用假公鑰加密再偷回自己的假server用自己的私鑰解密，
 server可以把自己的公鑰登記到CA那邊，client就可以去CA那邊確認這個公鑰是不是有登記的，就不怕遇到假公鑰，
 如果要做假，要連整個CA一起做假，太難了吧
+
+好，研究完發現他是教我們怎麼架一個CA，自己跟CA申請憑證，在把憑證清單給client端，然後client就可以連到自己的server，
+但這樣三端都要動到，
+我只是要把local host 開放給外網連而已啊
+----------------------------------------
+
+簡單來說，
+https://dashboard.ngrok.com/get-started
+照這個的Setup & Installation 1 > 2 > 3 > 4跑就好了，但樹梅派是arm架構，
+有好多個安裝檔R，請抓Linux (ARM)，如果有ARM64，不要抓，沒有就算了~~
