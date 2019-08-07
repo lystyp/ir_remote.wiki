@@ -1,0 +1,15 @@
+https://luozm.github.io/ngrok
+
+會用到SSL相關知識
+https://www.newscan.com.tw/all-seo/what-ssl-certificate.htm
+https://progressbar.tw/posts/101
+
+SSL與SSH差別
+https://kknews.cc/news/ppqmjpe.html
+
+SSL就是
+client > server (with CA)
+client有server的公鑰可以傳資料給server，
+怕別人做假的公鑰，讓client用假公鑰加密再偷回自己的假server用自己的私鑰解密，
+server可以把自己的公鑰登記到CA那邊，client就可以去CA那邊確認這個公鑰是不是有登記的，就不怕遇到假公鑰，
+如果要做假，要連整個CA一起做假，太難了吧
