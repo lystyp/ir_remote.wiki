@@ -1,0 +1,24 @@
+之前有遇到一個問題是，
+發現下指令
+sudo modprobe lirc_rp
+的時候，會發現/lib/modules裡面找不到lirc_rpi 這個module，
+重灌樹梅派，重裝lirc也沒有用，
+後來可以work的方式是
+ > 先重灌  
+ > 接著update apt-get然後 sudo apt-get install lirc
+ > 接著照
+http://epaper.gotop.com.tw/PDFSample/AEH002500.pdf
+安裝python 套件，
+sudo apt-get install python-dev
+sudo apt-get install python-gpio
+
+ > 接著再照
+https://mou.science/2018/08/03/pi-lirc-aircon-control/
+裝
+sudo apt install python3-gpiozero
+然後修改启动配置sudo vim /boot/config.txt，修改#dtoverlay=lirc-rpi这行为
+dtoverlay=lirc-rpi,gpio_in_pin=18,gpio_out_pin=17
+
+ > 最後照
+http://fu7771.blogspot.com/2017/12/lirc.html
+這篇文章把設定弄好，重開機，就好惹==
