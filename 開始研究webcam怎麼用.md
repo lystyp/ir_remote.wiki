@@ -1,0 +1,13 @@
+本來想要用windows 配docker模擬樹梅派，來跑看看相機的library，
+但是發現docker的container抓不到windows的USB，好像windows也不支援USB給docker用，
+所以還是只能直接在樹梅派上try了
+
+--------------
+目前是參考這個
+http://blake31113.github.io/2014/07/10/[%E5%88%86%E4%BA%AB][Raspberry-Pi-%E6%A8%B9%E8%8E%93%E6%B4%BE][Ras-PI-+-Webcam-+-MJPG-streamer-%E5%8D%B3%E6%99%82%E7%9B%A3%E6%8E%A7%E5%BD%B1%E8%B1%A1]/
+可以順利抓到影像了，
+他影像是用 8080 port 來讓別人抓，
+那我要試著用我的server去抓8080 port，在結合起來一起傳出去外網囉
+
+好，失敗。不知怎麼傳串流還要用port轉傳，
+來研究source code，看怎麼包到code裡面好了
