@@ -11,3 +11,11 @@ http://blake31113.github.io/2014/07/10/[%E5%88%86%E4%BA%AB][Raspberry-Pi-%E6%A8%
 
 好，失敗。不知怎麼傳串流還要用port轉傳，
 來研究source code，看怎麼包到code裡面好了
+
+--------------
+Fuuuuuuuuuuuuuuuuuuck!
+意外發現nodejs有類似重新導向url的功能，
+會是client > ir server > local camera server，
+重新導向的時候，不是叫client自己用url重新去連local server，
+而是讓ir server當作中介，去連local camera server，再發回應到client之類的吧，
+總之就是連127.0.0.1:8080的是ir server不是client
