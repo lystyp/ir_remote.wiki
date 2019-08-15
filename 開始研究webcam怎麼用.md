@@ -29,3 +29,10 @@ http://172.20.10.2:8080/stream_simple.html/?action=stream
 要導向這個
 http://127.0.0.1:8080/?action=stream
 直接回傳串流影像才行QAQ
+
+---------
+待念:
+nodejs持續傳串流的原理
+下面這篇有類似的關鍵字
+http://smandyscom.blogspot.com/2017/10/raspberry-piflask-mjpg-stream.html
+就是類似 stream response之類的
