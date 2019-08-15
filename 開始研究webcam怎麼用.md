@@ -21,3 +21,11 @@ Fuuuuuuuuuuuuuuuuuuck!
 總之就是連127.0.0.1:8080的是ir server不是client
 看看這篇的request library on which request-promise
 https://stackoverflow.com/questions/46145738/stream-response-into-http-response
+
+有一個問題是，導向
+http://172.20.10.2:8080/stream_simple.html/?action=stream
+這個不行，他是回傳整個html，然後再根據html去要串流影像
+
+要導向這個
+http://127.0.0.1:8080/?action=stream
+直接回傳串流影像才行QAQ
