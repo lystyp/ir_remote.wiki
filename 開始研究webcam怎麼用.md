@@ -19,3 +19,5 @@ Fuuuuuuuuuuuuuuuuuuck!
 重新導向的時候，不是叫client自己用url重新去連local server，
 而是讓ir server當作中介，去連local camera server，再發回應到client之類的吧，
 總之就是連127.0.0.1:8080的是ir server不是client
+看看這篇的request library on which request-promise
+https://stackoverflow.com/questions/46145738/stream-response-into-http-response
